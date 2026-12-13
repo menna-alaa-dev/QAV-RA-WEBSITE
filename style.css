@@ -1,0 +1,189 @@
+ /* Let's Start */
+body {
+    background-color: #102D52;
+    font-family: Georgia, serif;
+    color: white;
+    text-align: center;
+}
+
+hr {
+   border-color: #D4AF37;
+}
+
+.main-img {
+    width: 100%; 
+    height: auto;
+}
+
+.main-title {
+    color: #D4AF37;
+}
+
+.flag {
+    width: 35.5px;
+}
+
+.discover {
+    color: #D4AF37;
+}
+
+fieldset {
+    border-radius: 10px; 
+    border-color: #D4AF37;
+}
+
+.field-title {
+    color: #D4AF37;
+    font-size: large;
+    font-weight: bold;
+}
+
+.destination {
+    width: 100%;
+    padding: 10px;
+}
+
+.destination td {
+    padding: 15px;
+}
+
+@media screen and (max-width: 600px) {
+    fieldset {
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .destination {
+        display: block;
+        width: 100%;
+        padding: 0;
+    }
+
+    .destination tbody {
+        display: block;
+        width: 100%;
+    }
+
+    .destination tr {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .destination td {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 15px 0;
+    }
+
+    .des-img {
+        width: 100%;
+        max-width: 300px;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .table-container {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .tour-price {
+        width: 100%;
+        table-layout: fixed;
+    }
+
+    .tour-price th,
+    .tour-price td {
+        padding: 10px 4px;
+        font-size: 12px;
+        overflow-wrap: anywhere;
+    }
+    
+}
+
+.des-img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.des-line {
+    width: 100px;
+}
+
+button {
+    background-color: #D4AF37;
+    border: 2px solid #D4AF37;
+    border-radius: 15px;
+    font-family: georgia;
+    font-size: medium;
+    color: #102D52;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.table-container{
+    width: 100%;
+    border: 1px solid #D4AF37;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.tour-price {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tour-price th, 
+.tour-price td {
+    padding: 15px 10px;
+    line-height: 1.6;
+    border-bottom: 1px solid #D4AF37;
+}
+
+.tour-price tr:last-child td {
+    border-bottom: none;
+}
+
+.tour-price thead {
+    background-color: #D4AF37;
+    color: #102D52;
+}
+
+.describe1 {
+    background-color: #24466D;
+}
+
+/* Plan your Trip page */
+
+.plan-title {
+    font-style: italic;
+}
+
+.form-table {
+    border-spacing: 15px;
+}
+
+.input-design {
+    border-radius: 10px;
+    background-color: #F0F2F5;
+    color: #102D52;
+    padding: 8px;
+    font-family: Georgia, serif;
+}
+
+input[type="range"] {
+    accent-color: #D4AF37;
+    cursor: pointer;
+}
+
+.form-option {
+    text-align: left;
+    padding: 10px;
+}
+
+.terms {
+    color: #F0F2F5;
+}
