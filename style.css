@@ -12,7 +12,9 @@ hr {
 
 .main-img {
     width: 100%; 
-    height: auto;
+    height: 600px;
+    object-fit: cover;
+    display: block;
 }
 
 .main-title {
@@ -202,8 +204,10 @@ input[type="range"] {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    width: 100%;
+    box-sizing: border-box;
     padding: 20px 40px;
-    gap: 20px;
+    gap: 25px;
 }
 
 .nav-logo {
@@ -211,4 +215,81 @@ input[type="range"] {
     align-items: center;
     gap: 10px;
     text-decoration: none;
+}
+
+.nav-logo img {
+    width: 50px;
+    height: auto;
+}
+
+.nav-logo span {
+    font-size: 24px;
+    color: #D4AF37;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.nav-links a,
+.nav-actions a {
+    color: white;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover
+.nav-actions a:hover {
+    color: #D4AF37;
+}
+
+.nav-links a.active {
+    color: #D4AF37;
+    border-bottom: 2px solid #D4AF37;
+    padding-bottom: 6px;
+}
+
+.nav-actions .nav-cta {
+    background-color: #D4AF37;
+    color: #102D52;
+    padding: 12px 18px;
+    border-radius: 6px;
+    font-weight: bold;
+    border: 1px solid #D4AF37;
+    transition: all 0.3s ease;
+}
+
+.nav-actions .nav-cta:hover {
+    background-color: transparent;
+    color: #D4AF37;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
 }
