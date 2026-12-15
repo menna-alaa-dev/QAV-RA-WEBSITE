@@ -49,62 +49,6 @@ fieldset {
     padding: 15px;
 }
 
-@media screen and (max-width: 600px) {
-    fieldset {
-        min-width: 0;
-        box-sizing: border-box;
-    }
-
-    .destination {
-        display: block;
-        width: 100%;
-        padding: 0;
-    }
-
-    .destination tbody {
-        display: block;
-        width: 100%;
-    }
-
-    .destination tr {
-        display: flex;
-        flex-direction: column;
-        width: 100%;
-    }
-
-    .destination td {
-        display: block;
-        width: 100%;
-        box-sizing: border-box;
-        padding: 15px 0;
-    }
-
-    .des-img {
-        width: 100%;
-        max-width: 300px;
-        height: 200px;
-        object-fit: cover;
-    }
-
-    .table-container {
-        width: 100%;
-        box-sizing: border-box;
-    }
-
-    .tour-price {
-        width: 100%;
-        table-layout: fixed;
-    }
-
-    .tour-price th,
-    .tour-price td {
-        padding: 10px 4px;
-        font-size: 12px;
-        overflow-wrap: anywhere;
-    }
-    
-}
-
 .des-img {
     width: 300px;
     height: 200px;
@@ -197,7 +141,7 @@ input[type="range"] {
     position: absolute;
     top: 0;
     left: 0;
-    z-index: 2;
+    z-index: 4;
 }
 
 .nav-bar {
@@ -242,6 +186,7 @@ input[type="range"] {
     display: flex;
     align-items: center;
     gap: 15px;
+    flex-shrink: 0;
 }
 
 .nav-links a,
@@ -262,13 +207,6 @@ input[type="range"] {
     color: #D4AF37;
     border-bottom: 2px solid #D4AF37;
     padding-bottom: 6px;
-}
-
-.nav-actions {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    flex-shrink: 0;
 }
 
 .nav-actions .nav-cta {
@@ -300,7 +238,7 @@ input[type="range"] {
     content: "";
     position: absolute;
     inset: 0;
-    background-color: rgba(16, 45, 82, 0.45);
+    background-color: rgba(16, 45, 82, 0.65);
     z-index: 1;
 }
 
@@ -356,6 +294,117 @@ input[type="range"] {
     font-weight: bold;
 }
 
+/* Hero Search */
+
+.hero-search {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    max-width: 600px;
+    margin: 0 auto 25px;
+    padding: 0;
+    background-color: transparent;
+}
+
+.hero-search input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: none;
+    outline: none;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color: #102D52;
+    border-radius: 8px;
+}
+
+.hero-search button {
+    padding: 14px 22px;
+    border: 1px solid #D4AF37;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.hero-search button:hover {
+    background-color: transparent;
+    color: #D4AF37;
+    font-weight: bold;
+}
+
+
+@media screen and (max-width: 600px) {
+    fieldset {
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .destination {
+        display: block;
+        width: 100%;
+        padding: 0;
+    }
+
+    .destination tbody {
+        display: block;
+        width: 100%;
+    }
+
+    .destination tr {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .destination td {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 15px 0;
+    }
+
+    .des-img {
+        width: 100%;
+        max-width: 300px;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .table-container {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .tour-price {
+        width: 100%;
+        table-layout: fixed;
+    }
+
+    .tour-price th,
+    .tour-price td {
+        padding: 10px 4px;
+        font-size: 12px;
+        overflow-wrap: anywhere;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-content h2 {
+        font-size: 20px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+    
+    .hero-btn {
+        padding: 12px 24px;
+        font-size: 15px;
+    }
+}
+
 /* Responsive Design */
 
 @media screen and (max-width: 1100px) {
@@ -368,36 +417,90 @@ input[type="range"] {
         display: none;
     }
 
-    
-
     .mobile-menu {
         display: block;
+        position: relative;
         margin-left: auto;
     }
 
-    .mobile-menu:not([open]) .nav-links {
+    .mobile-menu:not([open]) .mobile-links {
     display: none;
     }
 
-    .mobile-menu summary {
-    display: block;
-    color: white;
-    font-size: 28px;
-    cursor: pointer;
-    list-style: none;
+    .mobile-links {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 210px;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        list-style: none;
+        margin: 12px 0 0;
+        padding: 18px;
+        background-color: #102D52;
+        border: 1px solid #D4AF37;
+        border-radius: 8px;
+        box-sizing: border-box;
+        z-index: 3;
     }
 
-    .nav-links {
-        gap: 12px;
+    .mobile-links a {
+        color: white;
+        text-decoration: none;
+        font-family: Arial, sans-serif;
+        font-weight: bold;
+    }
+
+    .mobile-links a:hover {
+        color: #D4AF37;
     }
 
     .nav-actions {
         gap: 10px;
+        display: none;
     }
 
-    .nav-links a,
-    .nav-actions a {
-        font-size: 14px;
+    .menu-icon {
+        font-size: 28px;
+        cursor: pointer;
+        color: white;
+        list-style: none;
+        display: block;
+    }
+
+    .menu-icon::-webkit-details-marker {
+        display: none;
+    }
+
+    .menu-icon::marker {
+        content: "";
+    }
+
+    .mobile-links li:last-child a {
+        display: block;
+        background-color: #D4AF37;
+        color: #102D52;
+        padding: 12px;
+        border-radius: 6px;
+        text-align: center;
+    }
+
+    .main-img {
+        object-position: center;
+    }
+
+    .hero-search {
+        width: 90%;
+        box-sizing: border-box;
+    }
+
+    .hero-search input {
+        font-size: 15px;
+    }   
+
+    .hero-search button {
+        padding: 14px 22px;
+        font-size: 15px;
     }
 }
-
