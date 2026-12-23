@@ -6,8 +6,9 @@
     position: fixed;
     top: 0;
     left: 0;
-    z-index: 4;
+    z-index: 100;
     background-color: #102D52;
+    box-sizing: border-box;
 }
 
 .nav-bar {
@@ -94,11 +95,13 @@
     display: none;
 }
 
+/* Hero */
+
 .hero {
     position: relative;
-    isolation: isolate;
     height: 100vh;
 }
+
 
 .hero::before {
     content: "";
@@ -190,6 +193,8 @@
     border: 1px solid #D4AF37;
     border-radius: 8px;
     font-weight: bold;
+    transition: all 0.3s ease;
+    font-size: 15px;
 }
 
 .hero-search button:hover {
@@ -203,6 +208,7 @@ body {
     font-family: Georgia, serif;
     color: white;
     text-align: center;
+    margin: 0;
 }
 
 hr {
@@ -214,6 +220,8 @@ hr {
     height: 100%;
     object-fit: cover;
     display: block;
+    position: absolute;
+    inset: 0;
 }
 
 .main-title {
@@ -334,6 +342,120 @@ input[type="range"] {
 }
 
 
+/* Featured Destination - Home */
+
+.featured-destinations {
+    padding: 70px 40px;
+    background-color: #F5F1E8;
+    color: #102D52;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    color: #102D52;
+    font-size: 36px;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.section-heading h2::after {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 3px;
+    background-color: #D4AF37;
+    margin: 15px auto 0;
+    border-radius: 2px;
+}
+
+.section-heading p {
+    font-size: 16px;
+}
+
+.destination-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.destination-card {
+    position: relative;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 12px;
+    transition: transform 0.4s ease;
+}
+
+.destination-card::before  {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(16, 45, 82, 0.01),
+        rgba(16, 45, 82, 0.43)
+        );
+        z-index: 1;
+}
+
+.destination-card:hover {
+    transform: translateY(-8px);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.destination-card:hover img {
+    transform: scale(1.08);
+}
+
+.destination-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 25px 20px;
+    color: #F0F2F5;
+    background: linear-gradient(transparent, rgba(16, 45, 82, 0.9));
+    z-index: 2;
+    font-weight: bold;
+}
+
+.destination-info h3 {
+    color: #D4AF37;
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+
+.explore-all-btn {
+    display: block;
+    width: fit-content;
+    margin: 40px auto 0;
+    padding: 13px 25px;
+    background-color: #D4AF37;
+    color: #102D52;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.explore-all-btn:hover {
+    background-color: #102D52;
+    color: #D4AF37;
+    font-weight: bold;
+}
+
 /* Footer Styles */
 
 .site-footer {
@@ -397,6 +519,8 @@ input[type="range"] {
     font-size: 14px;
     line-height: 1.7;
     max-width: 280px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 .footer-social {
@@ -440,87 +564,10 @@ input[type="range"] {
     font-size: 13px;
 }
 
-
-@media screen and (max-width: 600px) {
-    fieldset {
-        min-width: 0;
-        box-sizing: border-box;
-    }
-
-    .destination {
-        display: block;
-        width: 100%;
-        padding: 0;
-    }
-
-    .destination tbody {
-        display: block;
-        width: 100%;
-    }
-
-    .destination tr {
-        display: flex;
-        flex-direction: column;
-        width: 100%;
-    }
-
-    .destination td {
-        display: block;
-        width: 100%;
-        box-sizing: border-box;
-        padding: 15px 0;
-    }
-
-    .des-img {
-        width: 100%;
-        max-width: 300px;
-        height: 200px;
-        object-fit: cover;
-    }
-
-    .table-container {
-        width: 100%;
-        box-sizing: border-box;
-    }
-
-    .tour-price {
-        width: 100%;
-        table-layout: fixed;
-    }
-
-    .tour-price th,
-    .tour-price td {
-        padding: 10px 4px;
-        font-size: 12px;
-        overflow-wrap: anywhere;
-    }
-
-    .hero-content h1 {
-        font-size: 40px;
-    }
-
-    .hero-content h2 {
-        font-size: 20px;
-    }
-
-    .hero-content p {
-        font-size: 14px;
-    }
-    
-    .hero-btn {
-        padding: 12px 24px;
-        font-size: 15px;
-    }
-}
-
 /* Responsive Design */
 
 @media screen and (max-width: 1100px) {
-
-    .site-header {
-        padding: 0 20px;
-    }
-
+    
     .nav-bar {
         padding: 20px;
     }
@@ -612,10 +659,14 @@ input[type="range"] {
         font-size: 15px;
     }   
 
-    .hero-search button {
-        padding: 14px 22px;
-        font-size: 15px;
+    /* Featured Destinations - Home */
+
+    .destination-cards {
+        grid-template-columns: repeat(2, 1fr);
     }
+
+
+    /* Footer */
 
     .site-footer {
         padding: 40px 25px 20px;
@@ -634,3 +685,95 @@ input[type="range"] {
     }
 
 }
+
+@media screen and (max-width: 600px) {
+    
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-content h2 {
+        font-size: 20px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+    
+    .hero-btn {
+        padding: 12px 24px;
+        font-size: 15px;
+    }
+
+    /* Featured Destinations - Home */
+
+    .destination-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-destinations {
+        padding: 50px 20px;
+    }
+
+    .destination-info h3 {
+        font-size: 20px;
+        overflow-wrap: break-word;
+    }
+
+    fieldset {
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .destination {
+        display: block;
+        width: 100%;
+        padding: 0;
+    }
+
+    .destination tbody {
+        display: block;
+        width: 100%;
+    }
+
+    .destination tr {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .destination td {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 15px 0;
+    }
+
+    .des-img {
+        width: 100%;
+        max-width: 300px;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .table-container {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .tour-price {
+        width: 100%;
+        table-layout: fixed;
+    }
+
+    .tour-price th,
+    .tour-price td {
+        padding: 10px 4px;
+        font-size: 12px;
+        overflow-wrap: anywhere;
+    }
+
+    
+}
+
+
