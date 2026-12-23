@@ -1,147 +1,13 @@
  /* Let's Start */
-body {
-    background-color: #102D52;
-    font-family: Georgia, serif;
-    color: white;
-    text-align: center;
-}
-
-hr {
-   border-color: #D4AF37;
-}
-
-.main-img {
-    width: 100%; 
-    height: 100%;
-    object-fit: cover;
-    display: block;
-}
-
-.main-title {
-    color: #D4AF37;
-}
-
-.flag {
-    width: 35.5px;
-}
-
-.discover {
-    color: #D4AF37;
-}
-
-fieldset {
-    border-radius: 10px; 
-    border-color: #D4AF37;
-}
-
-.field-title {
-    color: #D4AF37;
-    font-size: large;
-    font-weight: bold;
-}
-
-.destination {
-    width: 100%;
-    padding: 10px;
-}
-
-.destination td {
-    padding: 15px;
-}
-
-.des-img {
-    width: 300px;
-    height: 200px;
-    object-fit: cover;
-}
-
-.des-line {
-    width: 100px;
-}
-
-button {
-    background-color: #D4AF37;
-    border: 2px solid #D4AF37;
-    border-radius: 15px;
-    font-family: georgia;
-    font-size: medium;
-    color: #102D52;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-.table-container{
-    width: 100%;
-    border: 1px solid #D4AF37;
-    border-radius: 10px;
-    overflow: hidden;
-}
-
-.tour-price {
-    width: 100%;
-    border-collapse: collapse;
-}
-
-.tour-price th, 
-.tour-price td {
-    padding: 15px 10px;
-    line-height: 1.6;
-    border-bottom: 1px solid #D4AF37;
-}
-
-.tour-price tr:last-child td {
-    border-bottom: none;
-}
-
-.tour-price thead {
-    background-color: #D4AF37;
-    color: #102D52;
-}
-
-.describe1 {
-    background-color: #24466D;
-}
-
-/* Plan your Trip page */
-
-.plan-title {
-    font-style: italic;
-}
-
-.form-table {
-    border-spacing: 15px;
-}
-
-.input-design {
-    border-radius: 10px;
-    background-color: #F0F2F5;
-    color: #102D52;
-    padding: 8px;
-    font-family: Georgia, serif;
-}
-
-input[type="range"] {
-    accent-color: #D4AF37;
-    cursor: pointer;
-}
-
-.form-option {
-    text-align: left;
-    padding: 10px;
-}
-
-.terms {
-    color: #F0F2F5;
-}
-
 /* navigation bar */
 
 .site-header {
     width: 100%;
-    position: absolute;
+    position: fixed;
     top: 0;
     left: 0;
     z-index: 4;
+    background-color: #102D52;
 }
 
 .nav-bar {
@@ -332,6 +198,248 @@ input[type="range"] {
     font-weight: bold;
 }
 
+body {
+    background-color: #102D52;
+    font-family: Georgia, serif;
+    color: white;
+    text-align: center;
+}
+
+hr {
+   border-color: #D4AF37;
+}
+
+.main-img {
+    width: 100%; 
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.main-title {
+    color: #D4AF37;
+}
+
+.flag {
+    width: 35.5px;
+}
+
+.discover {
+    color: #D4AF37;
+}
+
+fieldset {
+    border-radius: 10px; 
+    border-color: #D4AF37;
+}
+
+.field-title {
+    color: #D4AF37;
+    font-size: large;
+    font-weight: bold;
+}
+
+.destination {
+    width: 100%;
+    padding: 10px;
+}
+
+.destination td {
+    padding: 15px;
+}
+
+.des-img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.des-line {
+    width: 100px;
+}
+
+button {
+    background-color: #D4AF37;
+    border: 2px solid #D4AF37;
+    border-radius: 15px;
+    font-family: georgia;
+    font-size: medium;
+    color: #102D52;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.table-container{
+    width: 100%;
+    border: 1px solid #D4AF37;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.tour-price {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tour-price th, 
+.tour-price td {
+    padding: 15px 10px;
+    line-height: 1.6;
+    border-bottom: 1px solid #D4AF37;
+}
+
+.tour-price tr:last-child td {
+    border-bottom: none;
+}
+
+.tour-price thead {
+    background-color: #D4AF37;
+    color: #102D52;
+}
+
+.describe1 {
+    background-color: #24466D;
+}
+
+/* Plan your Trip page */
+
+.plan-title {
+    font-style: italic;
+}
+
+.form-table {
+    border-spacing: 15px;
+}
+
+.input-design {
+    border-radius: 10px;
+    background-color: #F0F2F5;
+    color: #102D52;
+    padding: 8px;
+    font-family: Georgia, serif;
+}
+
+input[type="range"] {
+    accent-color: #D4AF37;
+    cursor: pointer;
+}
+
+.form-option {
+    text-align: left;
+    padding: 10px;
+}
+
+.terms {
+    color: #F0F2F5;
+}
+
+
+/* Footer Styles */
+
+.site-footer {
+    background-color: #102D52;
+    color: #F0F2F5;
+    padding: 50px 40px 20px;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.footer-container > div {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.footer-container h3 {
+    color: #D4AF37;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.footer-container ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-container li {
+    margin-bottom: 12px;
+}
+
+.footer-container a {
+    color: #F5F1E8;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.footer-container a:hover {
+    color: #D4AF37;
+}
+
+.footer-about img {
+    width: 60px;
+    height: auto;
+}
+
+.footer-about h3 {
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+.footer-about p {
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 280px;
+}
+
+.footer-social {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 10px;
+    padding-left: 0;
+}
+
+.social-title {
+    color: #D4AF37;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.footer-social a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    border: 1px solid #D4AF37;
+    border-radius: 50%;
+    color: #D4AF37;
+    font-size: 16px;
+}
+
+.footer-social a:hover {
+    background-color: #D4AF37;
+    color: #102D52;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #D4AF37;
+    margin-top: 40px;
+    padding-top: 20px;
+    font-size: 13px;
+}
+
 
 @media screen and (max-width: 600px) {
     fieldset {
@@ -409,6 +517,10 @@ input[type="range"] {
 
 @media screen and (max-width: 1100px) {
 
+    .site-header {
+        padding: 0 20px;
+    }
+
     .nav-bar {
         padding: 20px;
     }
@@ -467,6 +579,7 @@ input[type="range"] {
         color: white;
         list-style: none;
         display: block;
+        margin-right: 8px;
     }
 
     .menu-icon::-webkit-details-marker {
@@ -503,4 +616,21 @@ input[type="range"] {
         padding: 14px 22px;
         font-size: 15px;
     }
+
+    .site-footer {
+        padding: 40px 25px 20px;
+    }
+
+    .footer-container {
+        row-gap: 35px;
+    }
+
+    .footer-container > div {
+        flex: 1 1 calc(50% - 30px);
+    }
+
+    .footer-about p {
+        max-width: 100%;
+    }
+
 }
